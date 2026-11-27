@@ -51,11 +51,15 @@ I'm someone who loves turning curiosity into code and ideas into working project
 </p>
 
 
+
 ## 🚀 Featured Projects
 
 <div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<div style="border: 1px solid #9B7BFF; border-radius: 14px; padding: 18px; margin-bottom: 14px; background-color: #17132A;">
+<div align="center">
 
 <h3>🔐 VaultX</h3>
 
@@ -67,7 +71,10 @@ I'm someone who loves turning curiosity into code and ideas into working project
 
 </div>
 
-<div style="border: 1px solid #8065D8; border-radius: 14px; padding: 18px; margin-bottom: 14px; background-color: #17132A;">
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
 
 <h3>🎨 Air Canvas</h3>
 
@@ -77,11 +84,16 @@ I'm someone who loves turning curiosity into code and ideas into working project
 
 <code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>NumPy</code>
 
-<p><b>Status:</b> In Progress · First version completed</p>
+<p><b>Status:</b> In Progress</p>
 
 </div>
 
-<div style="border: 1px solid #9B7BFF; border-radius: 14px; padding: 18px; margin-bottom: 14px; background-color: #17132A;">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
 
 <h3>⌨️ Typing Speed Tester</h3>
 
@@ -93,7 +105,10 @@ I'm someone who loves turning curiosity into code and ideas into working project
 
 </div>
 
-<div style="border: 1px solid #8065D8; border-radius: 14px; padding: 18px; margin-bottom: 14px; background-color: #17132A;">
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
 
 <h3>📄 Question Paper Formatter</h3>
 
@@ -105,7 +120,11 @@ I'm someone who loves turning curiosity into code and ideas into working project
 
 </div>
 
+</td>
+</tr>
+</table>
 </div>
+
 
 
 ## 💜 Contribution Graph
