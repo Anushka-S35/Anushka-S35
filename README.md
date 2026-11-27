@@ -1,3 +1,4 @@
+
 <!--
 PROFILE README
 Repository: Anushka-S35/Anushka-S35
@@ -20,7 +21,7 @@ Banner file: assets/banner.png
 
 ---
 
-## ✦ About Me
+## 👩‍💻 About Me
 
 I'm someone who loves turning curiosity into code and ideas into working projects.
 
@@ -30,7 +31,7 @@ I'm someone who loves turning curiosity into code and ideas into working project
 - 🚀 Building projects, experimenting with ideas and learning along the way.
 - ✨ Always curious about what I can create next.
 
-## ✦ Tech Stack
+## 🧰 Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,cs,python,html,css,js,react,php,mysql&theme=dark" alt="Programming technologies"/>
@@ -40,7 +41,7 @@ I'm someone who loves turning curiosity into code and ideas into working project
   <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Development tools"/>
 </p>
 
-## ✦ Currently Exploring
+## 🔭 Currently Exploring
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-9B7BFF?style=for-the-badge&logo=python&logoColor=white"/>
@@ -49,10 +50,21 @@ I'm someone who loves turning curiosity into code and ideas into working project
   <img src="https://img.shields.io/badge/Computer_Vision-55B8FF?style=for-the-badge"/>
 </p>
 
-## ✦ Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+### 🔐 VaultX
+
+**Your passwords, organized in one place.**
+
+A password manager project for storing and managing credentials with client-side encryption.
+
+`HTML` `CSS` `JavaScript`
+
+</td>
 <td width="50%" valign="top">
 
 ### 🎨 Air Canvas
@@ -64,23 +76,6 @@ A computer vision application that uses webcam-based hand tracking to draw on a 
 `Python` `OpenCV` `MediaPipe` `NumPy`
 
 **Status:** In Progress · First version completed
-
-<!-- Add the Air Canvas repository URL here -->
-
-</td>
-<td width="50%" valign="top">
-
-### 🔐 VaultX
-
-**Your passwords, organized in one place.**
-
-A password manager project for storing and managing credentials with client-side encryption.
-
-`HTML` `CSS` `JavaScript`
-
-[Frontend Repository](https://github.com/Anushka-S35/vaultX-frontend)
-
-[Password Manager Repository](https://github.com/Anushka-S35/VaultX-password-manager)
 
 </td>
 </tr>
@@ -95,8 +90,6 @@ A C-based application that measures typing speed and accuracy.
 
 `C`
 
-[View Repository](https://github.com/Anushka-S35/Typing-Speed-Tester)
-
 </td>
 <td width="50%" valign="top">
 
@@ -108,29 +101,17 @@ A Python module that converts structured JSON question paper data into a formatt
 
 `Python` `JSON` `Document Generation`
 
-[View Repository](https://github.com/Anushka-S35/Question-paper-formatting-)
-
 </td>
 </tr>
 </table>
 
-## ✦ GitHub Activity
+## 💜 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Anushka-S35&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B69CFF&icon_color=55B8FF&text_color=E6E1FF" height="165" alt="GitHub statistics"/>
+  <img src="https://ghchart.rshah.org/9B7BFF/Anushka-S35" width="100%" alt="Purple GitHub contribution graph"/>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Anushka-S35&theme=tokyonight&hide_border=true&background=0D1117&ring=B69CFF&fire=55B8FF&currStreakLabel=B69CFF" height="165" alt="GitHub contribution streak"/>
-</p>
-
-### Contribution Graph
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/Anushka-S35" width="100%" alt="GitHub contribution graph"/>
-</p>
-
-## ✦ Let's Connect
+## 🤝 Let's Connect
 
 <p align="center">
   <a href="https://github.com/Anushka-S35">
@@ -139,12 +120,9 @@ A Python module that converts structured JSON question paper data into a formatt
   <a href="https://www.linkedin.com/in/anushka-shelke-683614339/">
     <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=55B8FF"/>
   </a>
-  <!-- Replace YOUR_EMAIL with the email address you want public -->
-  <a href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=B69CFF"/>
-  </a>
 </p>
 
 <p align="center">
-  <i>Thanks for stopping by! Keep exploring, keep creating. ✨</i>
+  <i>Thanks for stopping by. Hope you found something interesting! 💜</i>
 </p>
+```
