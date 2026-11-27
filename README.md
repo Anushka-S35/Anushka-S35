@@ -50,60 +50,63 @@ I'm someone who loves turning curiosity into code and ideas into working project
   <img src="https://img.shields.io/badge/Computer_Vision-55B8FF?style=for-the-badge"/>
 </p>
 
+
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### 🔐 VaultX
+<div style="border: 1px solid #9B7BFF; border-radius: 14px; padding: 18px; margin-bottom: 14px; background-color: #17132A;">
 
-**Your passwords, organized in one place.**
+<h3>🔐 VaultX</h3>
 
-A password manager project for storing and managing credentials with client-side encryption.
+<b>Your passwords, organized in one place.</b>
 
-`HTML` `CSS` `JavaScript`
+<p>A password manager for storing and managing credentials with client-side encryption.</p>
 
-</td>
-<td width="50%" valign="top">
+<code>HTML</code> <code>CSS</code> <code>JavaScript</code>
 
-### 🎨 Air Canvas
+</div>
 
-**Draw in the air using your finger.**
+<div style="border: 1px solid #8065D8; border-radius: 14px; padding: 18px; margin-bottom: 14px; background-color: #17132A;">
 
-A computer vision application that uses webcam-based hand tracking to draw on a digital canvas.
+<h3>🎨 Air Canvas</h3>
 
-`Python` `OpenCV` `MediaPipe` `NumPy`
+<b>Draw in the air using your finger.</b>
 
-**Status:** In Progress · First version completed
+<p>A computer vision application that uses webcam-based hand tracking to draw on a digital canvas.</p>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>NumPy</code>
 
-### ⌨️ Typing Speed Tester
+<p><b>Status:</b> In Progress · First version completed</p>
 
-**How fast can you type?**
+</div>
 
-A C-based application that measures typing speed and accuracy.
+<div style="border: 1px solid #9B7BFF; border-radius: 14px; padding: 18px; margin-bottom: 14px; background-color: #17132A;">
 
-`C`
+<h3>⌨️ Typing Speed Tester</h3>
 
-</td>
-<td width="50%" valign="top">
+<b>How fast can you type?</b>
 
-### 📄 Question Paper Formatter
+<p>A C-based application that measures typing speed and accuracy.</p>
 
-**From structured data to formatted question papers.**
+<code>C</code>
 
-A Python module that converts structured JSON question paper data into a formatted Word document template.
+</div>
 
-`Python` `JSON` `Document Generation`
+<div style="border: 1px solid #8065D8; border-radius: 14px; padding: 18px; margin-bottom: 14px; background-color: #17132A;">
 
-</td>
-</tr>
-</table>
+<h3>📄 Question Paper Formatter</h3>
+
+<b>From structured data to formatted question papers.</b>
+
+<p>A Python module that converts structured JSON question paper data into a formatted Word document template.</p>
+
+<code>Python</code> <code>JSON</code> <code>Document Generation</code>
+
+</div>
+
+</div>
+
 
 ## 💜 Contribution Graph
 
