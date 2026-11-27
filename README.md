@@ -120,9 +120,11 @@ A Python module that converts structured JSON question paper data into a formatt
   <a href="https://www.linkedin.com/in/anushka-shelke-683614339/">
     <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=55B8FF"/>
   </a>
+  <a href="mailto:shelakeanushka@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=B69CFF"/>
+  </a>
 </p>
 
 <p align="center">
   <i>Thanks for stopping by. Hope you found something interesting! 💜</i>
 </p>
-```
