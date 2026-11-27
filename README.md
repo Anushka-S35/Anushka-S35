@@ -52,14 +52,14 @@ I'm someone who loves turning curiosity into code and ideas into working project
 
 
 
+
 ## 🚀 Featured Projects
 
-<div align="center">
+<br>
+
 <table>
 <tr>
 <td width="50%" valign="top">
-
-<div align="center">
 
 <h3>🔐 VaultX</h3>
 
@@ -69,12 +69,8 @@ I'm someone who loves turning curiosity into code and ideas into working project
 
 <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
 
-</div>
-
 </td>
 <td width="50%" valign="top">
-
-<div align="center">
 
 <h3>🎨 Air Canvas</h3>
 
@@ -86,14 +82,10 @@ I'm someone who loves turning curiosity into code and ideas into working project
 
 <p><b>Status:</b> In Progress</p>
 
-</div>
-
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-<div align="center">
 
 <h3>⌨️ Typing Speed Tester</h3>
 
@@ -103,12 +95,8 @@ I'm someone who loves turning curiosity into code and ideas into working project
 
 <code>C</code>
 
-</div>
-
 </td>
 <td width="50%" valign="top">
-
-<div align="center">
 
 <h3>📄 Question Paper Formatter</h3>
 
@@ -118,12 +106,13 @@ I'm someone who loves turning curiosity into code and ideas into working project
 
 <code>Python</code> <code>JSON</code> <code>Document Generation</code>
 
-</div>
-
 </td>
 </tr>
 </table>
-</div>
+
+<br>
+
+
 
 
 
