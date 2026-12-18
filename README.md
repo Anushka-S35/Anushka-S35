@@ -80,7 +80,6 @@ I'm someone who loves turning curiosity into code and ideas into working project
 
 <code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>NumPy</code>
 
-<p><b>Status:</b> In Progress</p>
 
 </td>
 </tr>
